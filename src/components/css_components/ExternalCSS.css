@@ -1,0 +1,17 @@
+
+.external-heading {
+  color: white;
+  background-color: #2563eb;
+  font-size: 40px;
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  text-align: center;
+
+  padding: 20px;
+  margin: 30px;
+
+  border: 3px solid darkblue;
+  border-radius: 12px;
+
+  text-shadow: 2px 2px 4px gray;
+}
