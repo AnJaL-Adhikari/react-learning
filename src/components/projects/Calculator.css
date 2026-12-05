@@ -1,0 +1,88 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.calculator {
+    width: 340px;
+    margin: 50px auto;
+    padding: 20px;
+    background: #1e1e2f;
+    border-radius: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Display */
+.calculator .value {
+    grid-column: span 4;
+    width: 100%;
+    height: 70px;
+    border: none;
+    outline: none;
+    background: #2c2c40;
+    color: white;
+    font-size: 28px;
+    text-align: right;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+/* All buttons */
+.calculator span {
+    height: 55px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #35354d;
+    color: white;
+    font-size: 20px;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    user-select: none;
+    transition: 0.2s ease;
+}
+
+.calculator span:hover {
+    background: #505070;
+    transform: scale(1.04);
+}
+
+.calculator span:active {
+    transform: scale(0.95);
+}
+
+/* Clear button - 2 horizontal spaces */
+.calculator .clear {
+    grid-column: span 2;
+    background: #e74c3c;
+}
+
+.calculator .clear:hover {
+    background: #c0392b;
+}
+
+.calculator .plus {
+    grid-row: span 2;
+    height: auto;
+    background: #f39c12;
+}
+
+.calculator .plus:hover {
+    background: #d68910;
+}
+
+.calculator .equal {
+    grid-column: span 1;
+    background: #2ecc71;
+}
+
+.calculator .equal:hover {
+    background: #27ae60;
+}
