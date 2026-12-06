@@ -1,0 +1,95 @@
+
+/* Main Accordion Card */
+.accordion-card {
+    width: 90%;
+    max-width: 700px;
+    margin: 15px auto;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+    transition: all 0.3s ease;
+}
+
+.accordion-card:hover {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 25px;
+    background-color: #f8fafc;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1e293b;
+    transition: background-color 0.3s ease;
+}
+
+.header:hover {
+    background-color: #eef2ff;
+}
+
+/* Plus and Minus Icon */
+.icon {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    border-radius: 50%;
+    background-color: #6366f1;
+    color: white;
+    font-size: 23px;
+    font-weight: 500;
+}
+
+/* Content */
+.content {
+    background-color: #ffffff;
+}
+
+/* Accordion Information */
+.card-info {
+    padding: 5px 25px 22px;
+    margin: 0;
+    color: #64748b;
+    font-size: 16px;
+    line-height: 1.7;
+    animation: slideDown 0.3s ease;
+}
+
+/* Animation */
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .accordion-card {
+        width: 95%;
+    }
+
+    .header {
+        padding: 16px;
+        font-size: 16px;
+    }
+
+    .card-info {
+        padding: 5px 16px 18px;
+        font-size: 14px;
+    }
+}
