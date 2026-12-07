@@ -1,0 +1,90 @@
+
+/* Main Container */
+.testimonials {
+    max-width: 600px;
+    width: 90%;
+    margin: 80px auto;
+    padding: 45px 35px;
+    background: linear-gradient(135deg, #ffffff, #f3f4f6);
+    border-radius: 18px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    transition: all 0.3s ease;
+}
+
+/* Quote */
+.testimonials-quote {
+    font-size: 24px;
+    font-weight: 500;
+    color: #333;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.testimonials-quote::before {
+    content: "“";
+    display: block;
+    font-size: 65px;
+    color: #6366f1;
+    line-height: 1;
+    margin-bottom: 10px;
+}
+
+/* Author */
+.testimonials-author {
+    font-size: 17px;
+    font-weight: 600;
+    color: #6366f1;
+    margin-bottom: 30px;
+}
+
+/* Navigation */
+.testimonials-nav {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+/* Buttons */
+.testimonials-nav button {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    background: #6366f1;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.testimonials-nav button:hover {
+    background: #4338ca;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(99, 102, 241, 0.3);
+}
+
+.testimonials-nav button:active {
+    transform: scale(0.95);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .testimonials {
+        padding: 30px 20px;
+        margin: 50px auto;
+    }
+
+    .testimonials-quote {
+        font-size: 19px;
+    }
+
+    .testimonials-author {
+        font-size: 15px;
+    }
+
+    .testimonials-nav button {
+        padding: 10px 24px;
+    }
+}
